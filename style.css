@@ -1,0 +1,25 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;700&display=swap');
+:root{--akzent:#0f766e}
+html{scroll-behavior:smooth}
+section{padding:5rem 0;scroll-margin-top:3rem}
+.hero{background:linear-gradient(135deg,#0f766e,#1e3a8a);color:#fff;padding:9rem 0 6rem}
+.avatar{width:140px;height:140px;border-radius:50%;background:#fff;color:var(--akzent);font-size:3rem;font-weight:700;display:grid;place-items:center}
+.btn-akzent{background:var(--akzent);color:#fff;border:0}.btn-akzent:hover{background:#115e59;color:#fff}
+.card{transition:transform .2s,box-shadow .2s}.card:hover{transform:translateY(-5px);box-shadow:0 10px 25px rgba(0,0,0,.15)}
+.progress-bar{background:var(--akzent);width:0;transition:width 1.2s}
+.reveal{transition:opacity .7s,transform .7s}.reveal.hidden{opacity:0;transform:translateY(30px)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
+/* Buntes Design */
+:root{--akzent:#db2777}
+body{font-family:'Space Grotesk',sans-serif}
+.navbar{border-bottom:3px solid #111!important}
+.hero{background:#fde047;color:#111;border-bottom:3px solid #111}
+.avatar{background:#f9a8d4;color:#111;border:3px solid #111;border-radius:24px;box-shadow:8px 8px 0 #111;transform:rotate(-5deg)}
+.card,.btn,.form-control,.progress{border:3px solid #111!important;border-radius:12px}
+.card{box-shadow:6px 6px 0 #111;--bs-card-bg:#a5f3fc;--bs-card-color:#111;--bs-card-title-color:#111}
+.col-md-4:nth-child(2) .card{--bs-card-bg:#bbf7d0}.col-md-4:nth-child(3) .card{--bs-card-bg:#fbcfe8}
+.card:hover{transform:translate(-3px,-3px);box-shadow:10px 10px 0 #111}
+.btn{box-shadow:4px 4px 0 #111;font-weight:700}
+.btn-akzent:hover{background:#be185d}
+.progress{height:22px}
+[data-bs-theme=dark] .form-control,[data-bs-theme=dark] .progress{border-color:#f9a8d4!important}

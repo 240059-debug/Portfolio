@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="de" data-bs-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meine persönliche Website</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="navbar navbar-expand-md bg-body border-bottom fixed-top">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#start">Nico</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-label="Menü"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#ueber">Über mich</a></li>
+        <li class="nav-item"><a class="nav-link" href="#skills">Fähigkeiten</a></li>
+        <li class="nav-item"><a class="nav-link" href="#projekte">Projekte</a></li>
+        <li class="nav-item"><a class="nav-link" href="#kontakt">Kontakt</a></li>
+      </ul>
+      <button id="theme" class="btn btn-sm btn-outline-secondary ms-md-3">Hell</button>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="start">
+  <div class="container d-flex flex-column align-items-center text-center">
+    <img class="avatar mb-4" src="profil.jpg" alt="Profilbild von Nico" style="object-fit:cover">
+    <h1 class="display-4 fw-bold">Hallo, ich bin Nico</h1>
+    <p class="lead">Ich bin <span id="typing" class="fw-semibold">HTL-Schüler</span></p>
+    <p class="small opacity-75">Beispielinhalte – bitte durch eigene Angaben ersetzen</p>
+    <a href="#projekte" class="btn btn-light btn-lg mt-2">Meine Projekte</a>
+  </div>
+</header>
+
+<section id="ueber">
+  <div class="container reveal" style="max-width:760px">
+    <h2 class="fw-bold mb-4">Über mich</h2>
+    <p>Ich bin Schüler an einer HTL in der Abteilung Informatik. Mich begeistert, wie aus ein paar Zeilen Code etwas entsteht, das man wirklich benutzen kann.</p>
+  </div>
+</section>
+
+<section id="skills" class="bg-body-tertiary">
+  <div class="container reveal" style="max-width:760px">
+    <h2 class="fw-bold mb-4">Fähigkeiten</h2>
+    <div class="d-flex flex-wrap gap-3"><span class="badge text-bg-warning fs-6 p-3 border border-2 border-dark">JavaScript</span><span class="badge text-bg-warning fs-6 p-3 border border-2 border-dark">HTML</span><span class="badge text-bg-warning fs-6 p-3 border border-2 border-dark">Bootstrap</span><span class="badge text-bg-warning fs-6 p-3 border border-2 border-dark">C#</span><span class="badge text-bg-warning fs-6 p-3 border border-2 border-dark">Linux-Konsole</span><span class="badge text-bg-warning fs-6 p-3 border border-2 border-dark">Git</span><span class="badge text-bg-warning fs-6 p-3 border border-2 border-dark">GitHub</span><span class="badge text-bg-warning fs-6 p-3 border border-2 border-dark">Netzwerktechnik</span></div>
+  </div>
+</section>
+
+<section id="projekte">
+  <div class="container reveal">
+    <h2 class="fw-bold mb-4">Projekte</h2>
+    <div class="row g-4">
+      <div class="col-md-4"><div class="card h-100"><div class="card-body"><h5 class="card-title">Mein Buch</h5><p class="card-text">Ich schreibe an einem eigenen Buch. Auch abseits vom Code bin ich gern kreativ.</p><span class="badge text-bg-secondary">Schreiben</span> <span class="badge text-bg-secondary">Kreativ</span> </div><div class="card-footer bg-transparent border-0 pb-3"><button class="btn btn-akzent w-100" disabled>Kommt bald</button></div></div></div>
+      <div class="col-md-4"><div class="card h-100"><div class="card-body"><h5 class="card-title">Spiele-Makros</h5><p class="card-text">Makros für Spiele wie Roblox, zum Ausprobieren und Automatisieren von Eingaben.</p><span class="badge text-bg-secondary">Makros</span> <span class="badge text-bg-secondary">Roblox</span> </div><div class="card-footer bg-transparent border-0 pb-3"><button class="btn btn-akzent w-100" disabled>Kommt bald</button></div></div></div>
+      <div class="col-md-4"><div class="card h-100"><div class="card-body"><h5 class="card-title">Mein Portfolio</h5><p class="card-text">Diese Website, die ich mit HTML, CSS, JavaScript und Bootstrap gestalte.</p><span class="badge text-bg-secondary">HTML</span> <span class="badge text-bg-secondary">JavaScript</span> <span class="badge text-bg-secondary">Bootstrap</span> </div><div class="card-footer bg-transparent border-0 pb-3"><a href="#start" class="btn btn-akzent w-100">Vorschau</a></div></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="kontakt" class="bg-body-tertiary">
+  <div class="container reveal" style="max-width:600px">
+    <h2 class="fw-bold mb-3">Kontakt</h2>
+    <p class="fs-5">Discord: <strong style="user-select:all">syntex2699</strong></p>
+    <button id="kopieren" class="btn btn-akzent">Discord-Tag kopieren</button>
+  </div>
+</section>
+
+<div id="flash" style="display:none;position:fixed;inset:0;background:#fff;z-index:3000"><button id="zurueck" class="btn btn-dark position-absolute bottom-0 end-0 m-4">Dark Mode</button></div>
+<footer class="text-center py-4 border-top">© <span id="jahr"></span> Nico</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
